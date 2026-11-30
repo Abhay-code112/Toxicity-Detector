@@ -1,0 +1,3 @@
+Download train.csv (or train.csv.zip) from
+https://www.kaggle.com/competitions/jigsaw-toxic-comment-classification-challenge/data
+(accept the competition rules first) and place it in this folder.

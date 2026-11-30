@@ -1,0 +1,13 @@
+# Install PyTorch FIRST with CUDA (see README), then:  pip install -r requirements.txt
+transformers>=4.45,<6
+tokenizers
+sentencepiece
+protobuf
+tiktoken
+pandas
+numpy
+scikit-learn
+matplotlib
+tqdm
+gradio>=4.40,<7
+pytest
